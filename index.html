@@ -17,7 +17,7 @@
         body {
             margin: 0;
             padding: 0;
-            overflow: hidden;
+            /*  */
             font-family: 'Inter', sans-serif;
             background: #ffffff;
         }
@@ -26,7 +26,7 @@
             position: relative;
             width: 1280px;
             height: 720px;
-            overflow: hidden;
+            
             background: #ffffff;
         }
         
@@ -114,7 +114,59 @@
             color: #94a3b8;
             margin-top: 8px;
         }
-    </style>
+    
+    .page-nav {
+        position: fixed;
+        bottom: 24px;
+        left: 50%;
+        transform: translateX(-50%);
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        justify-content: center;
+        z-index: 20;
+    }
+
+    .nav-button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        padding: 10px 18px;
+        border-radius: 999px;
+        border: 1px solid rgba(15, 23, 42, 0.12);
+        background: #ffffff;
+        color: #0f172a;
+        font-size: 14px;
+        font-weight: 600;
+        text-decoration: none;
+        transition: transform .18s ease, background .18s ease, border-color .18s ease, color .18s ease;
+    }
+
+    .nav-button:hover {
+        transform: translateY(-1px);
+        border-color: #008080;
+        color: #004d4d;
+    }
+
+    .nav-home {
+        background: #008080;
+        color: #ffffff;
+        border-color: #008080;
+    }
+
+    .nav-home:hover {
+        background: #006666;
+    }
+
+    .nav-button[aria-disabled="true"] {
+        opacity: 0.45;
+        pointer-events: none;
+        border-color: #cbd5e1;
+        color: #64748b;
+        background: #f8fafc;
+    }
+</style>
 </head>
 <body>
 <div class="slide-container">
@@ -136,6 +188,11 @@
                 A Collaborative E-Commerce Platform
             </div>
 </div>
+    <div class="page-nav">
+      <a class="nav-button nav-prev" aria-disabled="true">← Previous</a>
+      <a class="nav-button nav-home" href="index.html">Home</a>
+      <a class="nav-button nav-next" href="page2.html">Next →</a>
+    </div>
 </div>
 </body>
 </html>
