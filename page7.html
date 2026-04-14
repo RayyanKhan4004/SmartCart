@@ -1,0 +1,228 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Target Market - SmartCart Collective</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        font-family: "Inter", sans-serif;
+        background: #ffffff;
+      }
+
+      .slide-container {
+        position: relative;
+        width: 1280px;
+        height: 720px;
+        overflow: hidden;
+        background: #ffffff;
+      }
+
+      .left-accent {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 8px;
+        height: 720px;
+        background: linear-gradient(180deg, #008080 0%, #006666 100%);
+      }
+
+      .header {
+        position: absolute;
+        top: 40px;
+        left: 64px;
+        width: 1152px;
+      }
+
+      .header-title {
+        font-size: 54px;
+        font-weight: 700;
+        color: #1e293b;
+        letter-spacing: -1.5px;
+        line-height: 1.1;
+      }
+
+      .header-subtitle {
+        font-size: 20px;
+        color: #64748b;
+        margin-top: 10px;
+      }
+
+      .grid-container {
+        position: absolute;
+        top: 160px;
+        left: 64px;
+        width: 1152px;
+        height: 520px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 24px;
+      }
+
+      .segment-card {
+        background: #f8fafc;
+        border-radius: 12px;
+        padding: 28px;
+        display: flex;
+        flex-direction: column;
+        border: 1px solid #e2e8f0;
+        height: 248px;
+        justify-content: flex-start;
+        box-sizing: border-box;
+      }
+
+      .segment-header {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        margin-bottom: 16px;
+      }
+
+      .segment-icon {
+        width: 48px;
+        height: 48px;
+        background: #008080;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 20px;
+        flex-shrink: 0;
+      }
+
+      .segment-title {
+        font-size: 24px;
+        font-weight: 700;
+        color: #1e293b;
+        margin: 0;
+        line-height: 1.2;
+      }
+
+      .segment-description {
+        font-size: 15px;
+        color: #64748b;
+        line-height: 1.5;
+        margin: 0;
+        padding-left: 68px;
+        overflow: hidden;
+      }
+
+      .segment-tags {
+        display: flex;
+        gap: 8px;
+        margin-top: auto;
+        padding-left: 68px;
+      }
+
+      .segment-tag {
+        background: #e0f2f1;
+        border-radius: 20px;
+        padding: 4px 12px;
+        font-size: 13px;
+        color: #008080;
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="left-accent"></div>
+      <div class="header">
+        <div class="header-title">Target Market</div>
+        <div class="header-subtitle">
+          Four key audience segments for collaborative e-commerce
+        </div>
+      </div>
+      <div class="grid-container">
+        <div class="segment-card">
+          <div class="segment-header">
+            <div class="segment-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="segment-title">Students</div>
+          </div>
+          <div class="segment-description">
+            Campus-savvy, budget-conscious, and social buying behavior. Students
+            are looking for affordable shopping options and value group
+            purchasing for textbooks, electronics, and daily essentials.
+          </div>
+          <div class="segment-tags">
+            <div class="segment-tag">Budget-conscious</div>
+            <div class="segment-tag">Social buying</div>
+          </div>
+        </div>
+        <div class="segment-card">
+          <div class="segment-header">
+            <div class="segment-icon">
+              <i class="fas fa-mobile-alt"></i>
+            </div>
+            <div class="segment-title">Young Consumers</div>
+          </div>
+          <div class="segment-description">
+            Mobile-first, high social engagement, and trend-driven. Young
+            consumers are comfortable with digital platforms and seek
+            interactive shopping experiences with friends and peers.
+          </div>
+          <div class="segment-tags">
+            <div class="segment-tag">Mobile-first</div>
+            <div class="segment-tag">Trend-driven</div>
+          </div>
+        </div>
+        <div class="segment-card">
+          <div class="segment-header">
+            <div class="segment-icon">
+              <i class="fas fa-tags"></i>
+            </div>
+            <div class="segment-title">Price-Sensitive Users</div>
+          </div>
+          <div class="segment-description">
+            Deal-seekers and value-focused shoppers who are open to group
+            discounts. These users actively look for ways to reduce costs
+            through collaborative purchasing.
+          </div>
+          <div class="segment-tags">
+            <div class="segment-tag">Deal-seekers</div>
+            <div class="segment-tag">Value-focused</div>
+          </div>
+        </div>
+        <div class="segment-card">
+          <div class="segment-header">
+            <div class="segment-icon">
+              <i class="fas fa-shopping-bag"></i>
+            </div>
+            <div class="segment-title">Online Shoppers</div>
+          </div>
+          <div class="segment-description">
+            Familiar with e-commerce platforms like Daraz and willing to try
+            collaborative models. These users have experience with online
+            shopping and are open to new purchasing methods.
+          </div>
+          <div class="segment-tags">
+            <div class="segment-tag">E-commerce savvy</div>
+            <div class="segment-tag">Open to collaboration</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

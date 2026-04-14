@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Problem Statement - SmartCart Collective</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet"/>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+    
+    body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        font-family: 'Inter', sans-serif;
+        background: #ffffff;
+    }
+    
+    .slide-container {
+        position: relative;
+        width: 1280px;
+        height: 720px;
+        overflow: hidden;
+        background: #ffffff;
+    }
+    
+    .left-accent {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 8px;
+        height: 720px;
+        background: linear-gradient(180deg, #008080 0%, #006666 100%);
+    }
+    
+    .header {
+        position: absolute;
+        top: 40px;
+        left: 64px;
+        width: 1152px;
+    }
+    
+    .header-title {
+        font-size: 54px;
+        font-weight: 700;
+        color: #1e293b;
+        letter-spacing: -1.5px;
+        line-height: 1.1;
+    }
+    
+    .header-subtitle {
+        font-size: 20px;
+        color: #64748b;
+        margin-top: 10px;
+    }
+    
+    .grid-container {
+        position: absolute;
+        top: 160px;
+        left: 64px;
+        width: 1152px;
+        height: 520px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 32px;
+    }
+    
+    .problem-card {
+        background: #f8fafc;
+        border-radius: 12px;
+        padding: 36px;
+        display: flex;
+        flex-direction: column;
+        border: 1px solid #e2e8f0;
+        height: 100%;
+        justify-content: flex-start;
+    }
+    
+    .problem-header {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        margin-bottom: 24px;
+    }
+    
+    .problem-icon {
+        width: 54px;
+        height: 54px;
+        background: #008080;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 24px;
+        flex-shrink: 0;
+    }
+    
+    .problem-title {
+        font-size: 26px;
+        font-weight: 700;
+        color: #1e293b;
+        margin: 0;
+    }
+    
+    .problem-description {
+        font-size: 18px;
+        color: #64748b;
+        line-height: 1.6;
+        margin: 0;
+        padding-left: 74px;
+    }
+    
+    .problem-highlight {
+        color: #008080;
+        font-weight: 600;
+    }
+</style>
+</head>
+<body>
+<div class="slide-container">
+<div class="left-accent"></div>
+<div class="header">
+<div class="header-title">Problem Statement</div>
+<div class="header-subtitle">Key challenges in traditional e-commerce platforms</div>
+</div>
+<div class="grid-container">
+<div class="problem-card">
+<div class="problem-header">
+<div class="problem-icon">
+<i class="fas fa-user"></i>
+</div>
+<div class="problem-title">Individual Focus Only</div>
+</div>
+<div class="problem-description">
+                Traditional platforms focus on <span class="problem-highlight">individual purchases only</span>, with no cost-sharing opportunities. This limits affordability and creates barriers for users seeking collaborative buying options.
+            </div>
+</div>
+<div class="problem-card">
+<div class="problem-header">
+<div class="problem-icon">
+<i class="fas fa-truck"></i>
+</div>
+<div class="problem-title">High Delivery Costs</div>
+</div>
+<div class="problem-description">
+<span class="problem-highlight">High delivery charges</span> significantly increase overall expenses, making online shopping less economical for consumers and reducing purchase frequency.
+            </div>
+</div>
+<div class="problem-card">
+<div class="problem-header">
+<div class="problem-icon">
+<i class="fas fa-users"></i>
+</div>
+<div class="problem-title">No Group Buying</div>
+</div>
+<div class="problem-description">
+                No structured system for <span class="problem-highlight">group buying or shared payments</span>, creating a significant gap in collaborative commerce solutions.
+            </div>
+</div>
+<div class="problem-card">
+<div class="problem-header">
+<div class="problem-icon">
+<i class="fas fa-chart-line"></i>
+</div>
+<div class="problem-title">Market Gap</div>
+</div>
+<div class="problem-description">
+                Clear <span class="problem-highlight">gap in the digital marketplace</span> for collaborative commerce solutions that enable social purchasing and cost-sharing.
+            </div>
+</div>
+</div>
+</div>
+</body>
+</html>

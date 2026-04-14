@@ -1,0 +1,280 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Marketing Strategy - SmartCart Collective</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        font-family: "Inter", sans-serif;
+        background: #ffffff;
+      }
+
+      .slide-container {
+        position: relative;
+        width: 1280px;
+        height: 720px;
+        overflow: hidden;
+        background: #ffffff;
+      }
+
+      .left-accent {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 8px;
+        height: 720px;
+        background: linear-gradient(180deg, #008080 0%, #006666 100%);
+      }
+
+      .header {
+        position: absolute;
+        top: 40px;
+        left: 64px;
+        width: 1152px;
+      }
+
+      .header-title {
+        font-size: 54px;
+        font-weight: 700;
+        color: #1e293b;
+        letter-spacing: -1.5px;
+        line-height: 1.1;
+      }
+
+      .header-subtitle {
+        font-size: 22px;
+        color: #64748b;
+        margin-top: 10px;
+      }
+
+      .funnel-container {
+        position: absolute;
+        top: 155px;
+        left: 64px;
+        width: 1152px;
+        height: 520px;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+      }
+
+      .funnel-stage {
+        display: flex;
+        align-items: center;
+        margin-bottom: 8px;
+        position: relative;
+      }
+
+      .stage-box {
+        background: #f8fafc;
+        border: 2px solid #e2e8f0;
+        border-radius: 12px;
+        padding: 20px 24px;
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        position: relative;
+        transition: all 0.3s ease;
+      }
+
+      .stage-box:hover {
+        border-color: #008080;
+        box-shadow: 0 4px 12px rgba(0, 128, 128, 0.1);
+      }
+
+      .stage-icon {
+        width: 48px;
+        height: 48px;
+        background: #008080;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 20px;
+        flex-shrink: 0;
+      }
+
+      .stage-content {
+        flex: 1;
+      }
+
+      .stage-title {
+        font-size: 20px;
+        font-weight: 700;
+        color: #1e293b;
+        margin-bottom: 6px;
+      }
+
+      .stage-description {
+        font-size: 15px;
+        color: #64748b;
+        line-height: 1.4;
+        margin-bottom: 10px;
+      }
+
+      .stage-number {
+        position: absolute;
+        right: -60px;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 32px;
+        height: 32px;
+        background: #008080;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 14px;
+        font-weight: 600;
+      }
+
+      .arrow-down {
+        color: #008080;
+        font-size: 18px;
+        margin: 4px 0;
+      }
+
+      .stage-tags {
+        display: flex;
+        gap: 8px;
+      }
+
+      .stage-tag {
+        background: #e0f2f1;
+        border-radius: 20px;
+        padding: 4px 12px;
+        font-size: 13px;
+        color: #008080;
+        white-space: nowrap;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="left-accent"></div>
+      <div class="header">
+        <div class="header-title">Marketing Strategy</div>
+        <div class="header-subtitle">
+          Four-stage funnel to attract and retain young, digitally active users
+        </div>
+      </div>
+      <div class="funnel-container">
+        <!-- Stage 1 -->
+        <div class="funnel-stage">
+          <div class="stage-box" style="width: 800px">
+            <div class="stage-icon">
+              <i class="fas fa-bullhorn"></i>
+            </div>
+            <div class="stage-content">
+              <div class="stage-title">1. Awareness</div>
+              <div class="stage-description">
+                Social media campaigns (IG, TikTok, FB) and influencer
+                partnerships to build brand awareness among target audience.
+              </div>
+              <div class="stage-tags">
+                <div class="stage-tag">Instagram</div>
+                <div class="stage-tag">TikTok</div>
+                <div class="stage-tag">Influencers</div>
+              </div>
+            </div>
+            <div class="stage-number">1</div>
+          </div>
+        </div>
+        <div class="arrow-down">
+          <i class="fas fa-arrow-down"></i>
+        </div>
+        <!-- Stage 2 -->
+        <div class="funnel-stage">
+          <div class="stage-box" style="width: 750px">
+            <div class="stage-icon">
+              <i class="fas fa-graduation-cap"></i>
+            </div>
+            <div class="stage-content">
+              <div class="stage-title">2. Consideration</div>
+              <div class="stage-description">
+                Campus promotions, demo booths, and micro-influencers to engage
+                students and young consumers.
+              </div>
+              <div class="stage-tags">
+                <div class="stage-tag">Campus</div>
+                <div class="stage-tag">Demo booths</div>
+                <div class="stage-tag">Micro-influencers</div>
+              </div>
+            </div>
+            <div class="stage-number">2</div>
+          </div>
+        </div>
+        <div class="arrow-down">
+          <i class="fas fa-arrow-down"></i>
+        </div>
+        <!-- Stage 3 -->
+        <div class="funnel-stage">
+          <div class="stage-box" style="width: 700px">
+            <div class="stage-icon">
+              <i class="fas fa-share-alt"></i>
+            </div>
+            <div class="stage-content">
+              <div class="stage-title">3. Conversion</div>
+              <div class="stage-description">
+                Referral programs and limited-time group deals to convert
+                prospects into customers.
+              </div>
+              <div class="stage-tags">
+                <div class="stage-tag">Referral program</div>
+                <div class="stage-tag">Group deals</div>
+                <div class="stage-tag">Limited-time offers</div>
+              </div>
+            </div>
+            <div class="stage-number">3</div>
+          </div>
+        </div>
+        <div class="arrow-down">
+          <i class="fas fa-arrow-down"></i>
+        </div>
+        <!-- Stage 4 -->
+        <div class="funnel-stage">
+          <div class="stage-box" style="width: 650px">
+            <div class="stage-icon">
+              <i class="fas fa-heart"></i>
+            </div>
+            <div class="stage-content">
+              <div class="stage-title">4. Advocacy</div>
+              <div class="stage-description">
+                Community features, loyalty rewards, and shareable gifting to
+                turn customers into advocates.
+              </div>
+              <div class="stage-tags">
+                <div class="stage-tag">Community</div>
+                <div class="stage-tag">Loyalty rewards</div>
+                <div class="stage-tag">Shareable gifting</div>
+              </div>
+            </div>
+            <div class="stage-number">4</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

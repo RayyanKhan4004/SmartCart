@@ -1,0 +1,248 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Business Model - SmartCart Collective</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        font-family: "Inter", sans-serif;
+        background: #ffffff;
+      }
+
+      .slide-container {
+        position: relative;
+        width: 1280px;
+        height: 720px;
+        overflow: hidden;
+        background: #ffffff;
+      }
+
+      .left-accent {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 8px;
+        height: 720px;
+        background: linear-gradient(180deg, #008080 0%, #006666 100%);
+      }
+
+      .header {
+        position: absolute;
+        top: 40px;
+        left: 64px;
+        width: 1152px;
+      }
+
+      .header-title {
+        font-size: 54px;
+        font-weight: 700;
+        color: #1e293b;
+        letter-spacing: -1.5px;
+        line-height: 1.1;
+      }
+
+      .header-subtitle {
+        font-size: 22px;
+        color: #64748b;
+        margin-top: 10px;
+      }
+
+      .grid-container {
+        position: absolute;
+        top: 160px;
+        left: 64px;
+        width: 1152px;
+        height: 480px;
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: 1fr 1fr;
+        gap: 24px;
+      }
+
+      .revenue-card {
+        background: #f8fafc;
+        border-radius: 12px;
+        padding: 32px;
+        display: flex;
+        flex-direction: column;
+        border: 1px solid #e2e8f0;
+        height: 100%;
+        justify-content: flex-start;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .revenue-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 4px;
+        height: 100%;
+        background: #008080;
+      }
+
+      .revenue-header {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 20px;
+      }
+
+      .revenue-icon {
+        width: 52px;
+        height: 52px;
+        background: #008080;
+        border-radius: 10px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 22px;
+        flex-shrink: 0;
+      }
+
+      .revenue-title {
+        font-size: 24px;
+        font-weight: 700;
+        color: #1e293b;
+        margin: 0;
+        line-height: 1.2;
+      }
+
+      .revenue-description {
+        font-size: 16px;
+        color: #64748b;
+        line-height: 1.6;
+        margin: 0;
+        padding-left: 68px;
+      }
+
+      .revenue-amount {
+        font-size: 20px;
+        font-weight: 600;
+        color: #008080;
+        margin-top: 12px;
+        padding-left: 68px;
+      }
+
+      .note-box {
+        position: absolute;
+        bottom: 30px;
+        left: 64px;
+        width: 1152px;
+        background: #f0fdf4;
+        border: 1px solid #86efac;
+        border-radius: 8px;
+        padding: 18px 24px;
+        font-size: 18px;
+        color: #166534;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .note-icon {
+        color: #22c55e;
+        margin-right: 12px;
+        font-size: 20px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="left-accent"></div>
+      <div class="header">
+        <div class="header-title">Business Model</div>
+        <div class="header-subtitle">
+          Four diversified revenue streams for long-term sustainability
+        </div>
+      </div>
+      <div class="grid-container">
+        <div class="revenue-card">
+          <div class="revenue-header">
+            <div class="revenue-icon">
+              <i class="fas fa-percentage"></i>
+            </div>
+            <div class="revenue-title">Commission on Transactions</div>
+          </div>
+          <div class="revenue-description">
+            % fee per successful order placed on the platform. This is the
+            primary revenue source from all transactions.
+          </div>
+          <div class="revenue-amount">2-5% per transaction</div>
+        </div>
+        <div class="revenue-card">
+          <div class="revenue-header">
+            <div class="revenue-icon">
+              <i class="fas fa-truck"></i>
+            </div>
+            <div class="revenue-title">Delivery Charges</div>
+          </div>
+          <div class="revenue-description">
+            Tiered/zone-based logistics fees for order delivery. Covers shipping
+            costs and generates additional revenue.
+          </div>
+          <div class="revenue-amount">$2-8 per delivery</div>
+        </div>
+        <div class="revenue-card">
+          <div class="revenue-header">
+            <div class="revenue-icon">
+              <i class="fas fa-store"></i>
+            </div>
+            <div class="revenue-title">Seller Listing Fees</div>
+          </div>
+          <div class="revenue-description">
+            Subscription or per-listing charges for vendors to list products on
+            the platform.
+          </div>
+          <div class="revenue-amount">$10-50/month or $0.50/item</div>
+        </div>
+        <div class="revenue-card">
+          <div class="revenue-header">
+            <div class="revenue-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <div class="revenue-title">Group Purchase Margins</div>
+          </div>
+          <div class="revenue-description">
+            Margin on discounted group deals. Revenue from bulk purchases and
+            collective buying.
+          </div>
+          <div class="revenue-amount">5-15% margin on group deals</div>
+        </div>
+      </div>
+      <div class="note-box">
+        <span class="note-icon"><i class="fas fa-info-circle"></i></span>
+        <span
+          ><strong
+            >Diversified revenue mix ensures long-term sustainability.</strong
+          >
+          Multiple income streams reduce dependency on any single source.</span
+        >
+      </div>
+    </div>
+  </body>
+</html>

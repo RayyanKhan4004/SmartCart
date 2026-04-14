@@ -1,0 +1,303 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Proposed Solution - SmartCart Collective</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&amp;display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        font-family: "Inter", sans-serif;
+        background: #ffffff;
+      }
+
+      .slide-container {
+        position: relative;
+        width: 1280px;
+        height: 720px;
+        overflow: hidden;
+        background: #ffffff;
+      }
+
+      .left-accent {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 8px;
+        height: 720px;
+        background: linear-gradient(180deg, #008080 0%, #006666 100%);
+      }
+
+      .header {
+        position: absolute;
+        top: 60px;
+        left: 64px;
+        width: 1152px;
+      }
+
+      .header-title {
+        font-size: 54px;
+        font-weight: 700;
+        color: #1e293b;
+        letter-spacing: -1.5px;
+        line-height: 1.1;
+      }
+
+      .header-subtitle {
+        font-size: 20px;
+        color: #64748b;
+        margin-top: 10px;
+      }
+
+      .solution-container {
+        position: absolute;
+        top: 200px;
+        left: 64px;
+        width: 1152px;
+        height: 460px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .section {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 320px;
+      }
+
+      .section-title {
+        font-size: 24px;
+        font-weight: 700;
+        color: #1e293b;
+        margin-bottom: 24px;
+        text-align: center;
+      }
+
+      .problem-box {
+        background: #fef2f2;
+        border: 1px solid #fecaca;
+        border-radius: 12px;
+        padding: 24px;
+        width: 100%;
+        min-height: 240px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .problem-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 16px;
+        font-size: 16px;
+        color: #475569;
+      }
+
+      .problem-item:last-child {
+        margin-bottom: 0;
+      }
+
+      .problem-icon {
+        width: 28px;
+        height: 28px;
+        background: #ef4444;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 12px;
+        flex-shrink: 0;
+      }
+
+      .platform-box {
+        background: linear-gradient(135deg, #008080 0%, #006666 100%);
+        border-radius: 20px;
+        padding: 40px 24px;
+        width: 100%;
+        min-height: 320px;
+        text-align: center;
+        box-shadow: 0 10px 30px rgba(0, 128, 128, 0.2);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+      }
+
+      .platform-title {
+        font-size: 32px;
+        font-weight: 700;
+        color: white;
+        margin-bottom: 16px;
+        line-height: 1.2;
+      }
+
+      .platform-subtitle {
+        font-size: 18px;
+        color: rgba(255, 255, 255, 0.8);
+        margin-bottom: 32px;
+        line-height: 1.4;
+      }
+
+      .platform-features {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        justify-content: center;
+      }
+
+      .feature-tag {
+        background: rgba(255, 255, 255, 0.15);
+        border-radius: 20px;
+        padding: 8px 16px;
+        font-size: 14px;
+        color: white;
+        white-space: nowrap;
+      }
+
+      .solution-box {
+        background: #f0fdf4;
+        border: 1px solid #86efac;
+        border-radius: 12px;
+        padding: 24px;
+        width: 100%;
+        min-height: 240px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+      }
+
+      .solution-item {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        margin-bottom: 16px;
+        font-size: 16px;
+        color: #475569;
+      }
+
+      .solution-item:last-child {
+        margin-bottom: 0;
+      }
+
+      .solution-icon {
+        width: 28px;
+        height: 28px;
+        background: #22c55e;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 14px;
+        flex-shrink: 0;
+      }
+
+      .arrow {
+        font-size: 40px;
+        color: #008080;
+        padding-top: 50px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="slide-container">
+      <div class="left-accent"></div>
+      <div class="header">
+        <div class="header-title">Proposed Solution</div>
+        <div class="header-subtitle">
+          SmartCart Collective transforms traditional e-commerce through
+          collaborative purchasing
+        </div>
+      </div>
+      <div class="solution-container">
+        <div class="section">
+          <div class="section-title">Problems</div>
+          <div class="problem-box">
+            <div class="problem-item">
+              <div class="problem-icon"><i class="fas fa-user"></i></div>
+              <div>Individual-only purchases</div>
+            </div>
+            <div class="problem-item">
+              <div class="problem-icon"><i class="fas fa-truck"></i></div>
+              <div>High delivery costs</div>
+            </div>
+            <div class="problem-item">
+              <div class="problem-icon"><i class="fas fa-users"></i></div>
+              <div>No group buying system</div>
+            </div>
+            <div class="problem-item">
+              <div class="problem-icon"><i class="fas fa-chart-line"></i></div>
+              <div>Market gap for collaboration</div>
+            </div>
+          </div>
+        </div>
+        <div class="arrow">
+          <i class="fas fa-arrow-right"></i>
+        </div>
+        <div class="section">
+          <div class="platform-box">
+            <div class="platform-title">SmartCart Collective</div>
+            <div class="platform-subtitle">
+              Collaborative E-Commerce Platform
+            </div>
+            <div class="platform-features">
+              <div class="feature-tag">Group Buy</div>
+              <div class="feature-tag">Split Buy</div>
+              <div class="feature-tag">Gifting</div>
+              <div class="feature-tag">Social</div>
+            </div>
+          </div>
+        </div>
+        <div class="arrow">
+          <i class="fas fa-arrow-right"></i>
+        </div>
+        <div class="section">
+          <div class="section-title">Solutions</div>
+          <div class="solution-box">
+            <div class="solution-item">
+              <div class="solution-icon"><i class="fas fa-check"></i></div>
+              <div>Individual Purchase</div>
+            </div>
+            <div class="solution-item">
+              <div class="solution-icon"><i class="fas fa-check"></i></div>
+              <div>Group Buy (Discounts)</div>
+            </div>
+            <div class="solution-item">
+              <div class="solution-icon"><i class="fas fa-check"></i></div>
+              <div>Split Buy/Crowdfunding</div>
+            </div>
+            <div class="solution-item">
+              <div class="solution-icon"><i class="fas fa-check"></i></div>
+              <div>Birthday Group Gifting</div>
+            </div>
+            <div class="solution-item">
+              <div class="solution-icon"><i class="fas fa-check"></i></div>
+              <div>Social Commerce</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
