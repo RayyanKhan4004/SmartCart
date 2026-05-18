@@ -64,7 +64,8 @@ export const products: Product[] = [
     description: "Premium noise-cancelling headphones with 30hr battery life",
     price: 79.99,
     originalPrice: 129.99,
-    image: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop",
     category: "Electronics",
     mode: "group-buy",
     groupSize: 5,
@@ -80,7 +81,8 @@ export const products: Product[] = [
     description: "Fitness tracking, heart rate monitor, GPS enabled",
     price: 199.99,
     originalPrice: 299.99,
-    image: "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop",
     category: "Electronics",
     mode: "split-buy",
     deadline: "5 days left",
@@ -92,7 +94,8 @@ export const products: Product[] = [
     name: "Organic Coffee Maker",
     description: "Eco-friendly drip coffee maker with timer",
     price: 49.99,
-    image: "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=400&h=400&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=400&h=400&fit=crop",
     category: "Home & Kitchen",
     mode: "standard",
     rating: 4.2,
@@ -104,7 +107,8 @@ export const products: Product[] = [
     description: "Non-slip mat with blocks, strap, and carrying bag",
     price: 59.99,
     originalPrice: 89.99,
-    image: "https://images.unsplash.com/photo-1601925260368-ae2aa876b356?w=400&h=400&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1746796751590-a8c0f15d4900?q=80&w=1074&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D?w=400&h=400&fit=crop",
     category: "Sports & Fitness",
     mode: "group-buy",
     groupSize: 4,
@@ -119,7 +123,8 @@ export const products: Product[] = [
     name: "Mechanical Gaming Keyboard",
     description: "RGB backlit, cherry MX switches, aluminum frame",
     price: 149.99,
-    image: "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400&h=400&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=400&h=400&fit=crop",
     category: "Electronics",
     mode: "gifting",
     deadline: "Birthday in 7 days",
@@ -132,7 +137,8 @@ export const products: Product[] = [
     description: "Waterproof, 20hr battery, deep bass",
     price: 39.99,
     originalPrice: 59.99,
-    image: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=400&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=400&fit=crop",
     category: "Electronics",
     mode: "group-buy",
     groupSize: 6,
@@ -147,7 +153,8 @@ export const products: Product[] = [
     name: "Designer Backpack",
     description: "Water-resistant, laptop compartment, ergonomic design",
     price: 89.99,
-    image: "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=400&h=400&fit=crop",
     category: "Fashion",
     mode: "standard",
     rating: 4.3,
@@ -159,7 +166,8 @@ export const products: Product[] = [
     description: "Waterproof, image stabilization, wide angle lens",
     price: 249.99,
     originalPrice: 349.99,
-    image: "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400&h=400&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?w=400&h=400&fit=crop",
     category: "Electronics",
     mode: "split-buy",
     deadline: "4 days left",
@@ -171,7 +179,8 @@ export const products: Product[] = [
     name: "Smart Home Hub",
     description: "Control all your smart devices from one place",
     price: 129.99,
-    image: "https://images.unsplash.com/photo-1558089687-f282ffcbc126?w=400&h=400&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1558089687-f282ffcbc126?w=400&h=400&fit=crop",
     category: "Smart Home",
     mode: "gifting",
     deadline: "Birthday in 3 days",
@@ -184,7 +193,8 @@ export const products: Product[] = [
     description: "Lightweight, breathable, responsive cushioning",
     price: 119.99,
     originalPrice: 159.99,
-    image: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop",
     category: "Sports & Fitness",
     mode: "group-buy",
     groupSize: 3,
@@ -199,7 +209,8 @@ export const products: Product[] = [
     name: "Espresso Machine",
     description: "15-bar pressure, milk frother, compact design",
     price: 199.99,
-    image: "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=400&h=400&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1517668808822-9ebb02f2a0e6?w=400&h=400&fit=crop",
     category: "Home & Kitchen",
     mode: "split-buy",
     deadline: "8 days left",
@@ -212,7 +223,8 @@ export const products: Product[] = [
     description: "Active noise cancellation, 24hr battery, IPX5",
     price: 69.99,
     originalPrice: 99.99,
-    image: "https://images.unsplash.com/photo-1590658268037-6bf12f032f55?w=400&h=400&fit=crop",
+    image:
+      "https://images.unsplash.com/photo-1655560378428-7605bda51749?w=400&h=400&fit=crop",
     category: "Electronics",
     mode: "standard",
     rating: 4.4,
@@ -225,7 +237,8 @@ export const groupBuys: GroupBuy[] = [
     id: 1,
     productId: 1,
     productName: "Wireless Bluetooth Headphones",
-    productImage: "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop",
+    productImage:
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=400&h=400&fit=crop",
     targetSize: 5,
     currentMembers: 3,
     discountedPrice: 79.99,
@@ -238,7 +251,8 @@ export const groupBuys: GroupBuy[] = [
     id: 2,
     productId: 4,
     productName: "Premium Yoga Mat Set",
-    productImage: "https://images.unsplash.com/photo-1601925260368-ae2aa876b356?w=400&h=400&fit=crop",
+    productImage:
+      "https://images.unsplash.com/photo-1591291621164-2c6367723315?q=80&w=2071&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D?w=400&h=400&fit=crop",
     targetSize: 4,
     currentMembers: 2,
     discountedPrice: 59.99,
@@ -251,7 +265,8 @@ export const groupBuys: GroupBuy[] = [
     id: 3,
     productId: 6,
     productName: "Portable Bluetooth Speaker",
-    productImage: "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=400&fit=crop",
+    productImage:
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=400&h=400&fit=crop",
     targetSize: 6,
     currentMembers: 4,
     discountedPrice: 39.99,
@@ -264,7 +279,8 @@ export const groupBuys: GroupBuy[] = [
     id: 4,
     productId: 10,
     productName: "Running Shoes Pro",
-    productImage: "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop",
+    productImage:
+      "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=400&h=400&fit=crop",
     targetSize: 3,
     currentMembers: 1,
     discountedPrice: 119.99,

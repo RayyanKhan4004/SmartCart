@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { ShoppingCart, Package, Users, SplitSquareHorizontal, Gift, LayoutDashboard, Menu, X, LogIn, LogOut, Shield, Settings, Store, Truck, UserCog } from "lucide-react";
+import { ShoppingCart, Package, Users, SplitSquareHorizontal, Gift, LayoutDashboard, Menu, X, LogIn, LogOut, Shield, Settings, Store, Truck, UserCog, Sparkles } from "lucide-react";
 import { useState } from "react";
 import { useAuth } from "@/context/AuthContext";
 import { ROLE_CONFIG } from "@/context/AuthContext";
@@ -10,6 +10,7 @@ import { ROLE_CONFIG } from "@/context/AuthContext";
 const publicLinks = [
   { href: "/", label: "Home", icon: ShoppingCart },
   { href: "/products", label: "Products", icon: Package },
+  { href: "/find-group", label: "Find Groups", icon: Sparkles },
   { href: "/group-buy", label: "Group Buy", icon: Users },
   { href: "/split-buy", label: "Split Buy", icon: SplitSquareHorizontal },
   { href: "/gifting", label: "Gifting", icon: Gift },
