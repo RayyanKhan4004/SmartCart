@@ -132,7 +132,7 @@ smartcart-prototype/
 │   ├── app/
 │   │   ├── layout.tsx                    # Root layout with providers
 │   │   ├── page.tsx                      # Home/Landing page
-│   │   ├── providers.tsx                 # Auth + Group context providers
+│   │   ├── providers.tsx                 # Auth + Group + Cart context providers
 │   │   ├── globals.css                   # Theme & Tailwind config
 │   │   │
 │   │   ├── (auth)/                       # Auth route group
@@ -140,7 +140,8 @@ smartcart-prototype/
 │   │   │   ├── login/page.tsx            # Login with demo accounts
 │   │   │   └── register/page.tsx         # Registration form
 │   │   │
-│   │   ├── products/page.tsx             # Product catalog with filters
+│   │   ├── products/page.tsx             # Product catalog (standard + collaborative)
+│   │   ├── products/[id]/page.tsx        # Product detail with purchase options
 │   │   ├── group-buy/page.tsx            # Group Buy feature page
 │   │   ├── split-buy/page.tsx            # Split Buy/Crowdfunding page
 │   │   ├── gifting/page.tsx              # Birthday Gifting page
@@ -148,6 +149,9 @@ smartcart-prototype/
 │   │   │
 │   │   ├── find-group/page.tsx           # Find groups + stranger matching
 │   │   ├── group/[id]/page.tsx           # Group detail + chat
+│   │   │
+│   │   ├── cart/page.tsx                 # Shopping cart
+│   │   ├── checkout/page.tsx             # Checkout + payment + live tracking
 │   │   │
 │   │   ├── settings/
 │   │   │   └── apply-role/page.tsx       # Role application system
@@ -160,7 +164,7 @@ smartcart-prototype/
 │   │       └── rider/page.tsx            # Rider/Delivery dashboard
 │   │
 │   ├── components/
-│   │   ├── Navbar.tsx                    # Auth-aware navigation
+│   │   ├── Navbar.tsx                    # Auth-aware navigation + cart count
 │   │   ├── Footer.tsx                    # Site footer
 │   │   ├── ChatPanel.tsx                 # Group chat component
 │   │   └── ui/
@@ -172,7 +176,8 @@ smartcart-prototype/
 │   │
 │   ├── context/
 │   │   ├── AuthContext.tsx               # Auth state + role management
-│   │   └── GroupContext.tsx              # Groups, chat, stranger matching
+│   │   ├── GroupContext.tsx              # Groups, chat, stranger matching
+│   │   └── CartContext.tsx               # Cart, orders, checkout
 │   │
 │   └── lib/
 │       ├── data.ts                       # Mock product/order data
@@ -239,8 +244,9 @@ All passwords: `demo123`
 | Route | Description |
 |---|---|
 | `/` | Landing page with hero, features, active groups, CTA |
-| `/products` | Product catalog (12 products) with search, category & mode filters |
-| `/group-buy` | Group Buy feature overview with active groups |
+| `/products` | Product catalog: standard products on top, collaborative below |
+| `/products/[id]` | **Product detail page** with info, copyable link, purchase options |
+| `/group-buy` | Group Buy feature with active groups + product cards |
 | `/split-buy` | Split Buy/Crowdfunding with contribution tracking |
 | `/gifting` | Birthday Gifting with gift events |
 | `/find-group` | **Browse groups, join by code, create groups, match with strangers** |
@@ -252,6 +258,8 @@ All passwords: `demo123`
 
 | Route | Access | Description |
 |---|---|---|
+| `/cart` | All users | Shopping cart with quantity controls, order summary |
+| `/checkout` | All users | **Full checkout**: shipping → payment → live tracking |
 | `/dashboard` | User | Personal stats, activity, participations |
 | `/settings/apply-role` | All roles | Apply for platform roles, track applications |
 | `/panel/super-admin` | Super Admin | Revenue, users, system health, approve applications |
@@ -262,17 +270,95 @@ All passwords: `demo123`
 
 ---
 
+## Product Detail & Purchase Flow
+
+### Product Detail Page (`/products/[id]`)
+
+Clicking any product opens its detail page with:
+
+- **Product Info**: Image, name, category, rating, reviews, description
+- **Copyable Link**: Click "Copy Link" to share the product URL
+- **Product ID**: Displayed for reference
+- **Pricing**: Current price, original price, savings percentage
+
+### Purchase Options
+
+Every product offers multiple ways to buy:
+
+1. **Add to Cart** (Standard) - Add to cart for immediate checkout
+2. **Create Group Buy** - Start a group for this product, get discount
+3. **Create Split Buy** - Split the cost with 3 people
+4. **Create Gift Pool** - Pool money with 5 friends as a gift
+
+If an existing group exists for the product, a **"Join Existing Group"** button appears.
+
+### Products Page Layout
+
+- **Top Section**: Standard products with "Add to Cart" buttons
+- **Bottom Section**: Collaborative products (Group Buy, Split Buy, Gifting)
+- **Filters**: Search, category tabs, mode filter buttons
+- **CTAs**: All buttons are functional - Add to Cart, Create Group, Join Group, etc.
+
+---
+
+## Cart & Checkout
+
+### Cart Page (`/cart`)
+
+- View all cart items with images, names, quantities
+- **Quantity Controls**: +/- buttons to adjust quantities
+- **Remove Items**: Trash icon to remove individual items
+- **Clear Cart**: Button to empty entire cart
+- **Order Summary**: Subtotal, delivery fee (free over $100), tax (8%), total
+- **Proceed to Checkout**: Button to start checkout flow
+
+### Checkout Flow (`/checkout`)
+
+**4-Step Process:**
+
+1. **Shipping** - Enter name, address, city, ZIP, phone
+2. **Payment** - Choose method: Credit Card, Cash on Delivery, or Digital Wallet
+   - Card: Enter card number, expiry, CVV (dummy)
+   - COD: Pay on delivery
+   - Wallet: Use SmartCart wallet balance
+3. **Confirmation** - Order placed with order ID
+4. **Live Tracking** - Real-time order tracking with:
+   - **Simulated Map** showing store, rider, and destination
+   - **Rider Info**: Name, phone, call button
+   - **Order Timeline**: Confirmed → Preparing → Picked Up → In Transit → Delivered
+   - **Progress Bar** showing delivery progress
+   - **Delivery Address** display
+
+---
+
 ## Group & Chat System
 
 ### Creating a Group
 
-1. Navigate to `/find-group` → **Create Group** tab
-2. Select type: Group Buy or Split Buy
-3. Enter product details, target size, deadline
-4. Choose **Public** (browsable) or **Private** (invite-only)
-5. System generates a unique **Invite Code** (e.g., `SC-X7K2M9`) and **Invite Link**
+**From `/find-group` → Create Group tab:**
+1. Select type: Group Buy, Split Buy, or Gifting
+2. Enter product details, target size, deadline
+3. Choose **Public** (browsable) or **Private** (invite-only)
+4. System generates a unique **Invite Code** (e.g., `SC-X7K2M9`) and redirects to group page
+
+**From Product Pages (`/group-buy`, `/split-buy`, `/gifting`):**
+- Each product card has a **"Create Group for This Product"** button
+- Clicking it instantly creates a group pre-filled with that product's details
+- You're redirected to the group page with chat and invite code ready
+
+**Copy Invite Message:**
+- Each product card also has a **"Copy Invite Message"** button
+- Copies a pre-formatted message to clipboard like:
+  > "Join my SmartCart group buy for 'Wireless Headphones' at $79.99 (38% off)!"
+- Paste this message in WhatsApp, Discord, social media to invite known members
 
 ### Joining a Group
+
+**By "Join This Group" Button:**
+- On `/group-buy`, `/split-buy`, `/gifting` pages, each active group card has a **"Join This Group"** button
+- Clicking it instantly adds you to the group
+- Button changes to "✓ Joined! Redirecting..." then takes you to the group chat page
+- If already joined, button shows **"Go to Group Chat"**
 
 **By Invite Code:**
 1. Go to `/find-group` → **Join by Code** tab
@@ -326,7 +412,7 @@ User A posts request          User B posts request
 
 1. Go to `/find-group` → **Find Strangers** tab
 2. Click **Post Request**
-3. Select type (Group Buy / Split Buy)
+3. Select type (Group Buy / Split Buy / Gifting)
 4. Enter product name, price, target size, budget
 5. Add a message describing what you want
 6. Request appears in the public feed
@@ -419,6 +505,13 @@ Logout → Clear context → Redirect to /login
 - Traditional individual checkout
 - Same product catalog
 - Option to convert to group buy
+
+### Cart & Checkout
+- **Cart**: Add/remove items, quantity controls, order summary
+- **Checkout Flow**: 4-step process (Shipping → Payment → Confirmation → Tracking)
+- **Payment Methods**: Credit Card (dummy), Cash on Delivery, Digital Wallet
+- **Live Tracking**: Simulated map with rider location, order timeline, progress bar
+- **Free Shipping**: Orders over $100
 
 ---
 

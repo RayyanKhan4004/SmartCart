@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { ShoppingCart, Package, Users, SplitSquareHorizontal, Gift, LayoutDashboard, Menu, X, LogIn, LogOut, Shield, Settings, Store, Truck, UserCog, Sparkles } from "lucide-react";
 import { useState } from "react";
 import { useAuth } from "@/context/AuthContext";
+import { useCart } from "@/context/CartContext";
 import { ROLE_CONFIG } from "@/context/AuthContext";
 
 const publicLinks = [
@@ -29,6 +30,7 @@ export default function Navbar() {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
   const { user, logout } = useAuth();
+  const { cartCount } = useCart();
 
   const links = user ? [...publicLinks, ...(rolePanelLinks[user.role] || [])] : publicLinks;
 
@@ -66,6 +68,14 @@ export default function Navbar() {
         </nav>
 
         <div className="hidden lg:flex items-center gap-2">
+          <Link href="/cart" className="relative p-2 rounded-md hover:bg-accent transition-colors">
+            <ShoppingCart className="h-5 w-5" />
+            {cartCount > 0 && (
+              <span className="absolute -top-1 -right-1 h-5 w-5 rounded-full bg-primary text-primary-foreground text-[10px] font-bold flex items-center justify-center">
+                {cartCount}
+              </span>
+            )}
+          </Link>
           {user ? (
             <>
               <Link href="/settings/apply-role">
@@ -133,7 +143,21 @@ export default function Navbar() {
                   {link.label}
                 </Link>
               );
-            })}
+            }            )}
+
+            <Link
+              href="/cart"
+              onClick={() => setMobileOpen(false)}
+              className="flex items-center gap-3 rounded-md px-3 py-2.5 text-sm font-medium text-muted-foreground hover:bg-accent hover:text-accent-foreground transition-colors"
+            >
+              <ShoppingCart className="h-4 w-4" />
+              Cart
+              {cartCount > 0 && (
+                <span className="ml-auto h-5 w-5 rounded-full bg-primary text-primary-foreground text-[10px] font-bold flex items-center justify-center">
+                  {cartCount}
+                </span>
+              )}
+            </Link>
 
             {user && (
               <Link

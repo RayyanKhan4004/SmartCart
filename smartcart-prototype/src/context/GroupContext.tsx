@@ -52,7 +52,7 @@ export interface StrangerRequest {
   productName: string;
   productImage: string;
   productPrice: number;
-  type: "group-buy" | "split-buy";
+  type: "group-buy" | "split-buy" | "gifting";
   targetSize: number;
   budget: string;
   message: string;

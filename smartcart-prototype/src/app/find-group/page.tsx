@@ -33,6 +33,7 @@ import {
   ExternalLink,
   Tag,
   X,
+  Gift,
 } from "lucide-react";
 
 export default function FindGroupPage() {
@@ -61,7 +62,7 @@ export default function FindGroupPage() {
 
   // Create form state
   const [createForm, setCreateForm] = useState({
-    type: "group-buy" as "group-buy" | "split-buy",
+    type: "group-buy" as "group-buy" | "split-buy" | "gifting",
     productName: "",
     productPrice: "",
     targetSize: "",
@@ -70,9 +71,8 @@ export default function FindGroupPage() {
     isPublic: true,
   });
 
-  // Request form state
   const [requestForm, setRequestForm] = useState({
-    type: "group-buy" as "group-buy" | "split-buy",
+    type: "group-buy" as "group-buy" | "split-buy" | "gifting",
     productName: "",
     productPrice: "",
     targetSize: "",
@@ -305,10 +305,12 @@ export default function FindGroupPage() {
                         className={
                           group.type === "group-buy"
                             ? "bg-green-500"
-                            : "bg-purple-500"
+                            : group.type === "split-buy"
+                            ? "bg-purple-500"
+                            : "bg-pink-500"
                         }
                       >
-                        {group.type === "group-buy" ? "Group Buy" : "Split Buy"}
+                        {group.type === "group-buy" ? "Group Buy" : group.type === "split-buy" ? "Split Buy" : "Gifting"}
                       </Badge>
                       {group.discountedPrice && (
                         <Badge className="bg-red-500">
@@ -430,6 +432,18 @@ export default function FindGroupPage() {
                       >
                         <SplitSquareHorizontal className="h-3.5 w-3.5" /> Split
                         Buy
+                      </button>
+                      <button
+                        onClick={() =>
+                          setRequestForm({ ...requestForm, type: "gifting" })
+                        }
+                        className={`flex-1 flex items-center justify-center gap-1 px-3 py-2 rounded-md text-sm font-medium border ${
+                          requestForm.type === "gifting"
+                            ? "bg-primary text-primary-foreground border-primary"
+                            : "border-border"
+                        }`}
+                      >
+                        <Gift className="h-3.5 w-3.5" /> Gifting
                       </button>
                     </div>
                   </div>
@@ -593,10 +607,12 @@ export default function FindGroupPage() {
                           className={
                             req.type === "group-buy"
                               ? "bg-green-500"
-                              : "bg-purple-500"
+                              : req.type === "split-buy"
+                              ? "bg-purple-500"
+                              : "bg-pink-500"
                           }
                         >
-                          {req.type === "group-buy" ? "Group Buy" : "Split Buy"}
+                          {req.type === "group-buy" ? "Group Buy" : req.type === "split-buy" ? "Split Buy" : "Gifting"}
                         </Badge>
                         <span className="text-xs text-muted-foreground">
                           Needs {req.targetSize} people
@@ -692,6 +708,24 @@ export default function FindGroupPage() {
                       <p className="font-semibold">Split Buy</p>
                       <p className="text-xs text-muted-foreground">
                         Share cost of one item
+                      </p>
+                    </div>
+                  </button>
+                  <button
+                    onClick={() =>
+                      setCreateForm({ ...createForm, type: "gifting" })
+                    }
+                    className={`flex-1 flex items-center justify-center gap-2 px-4 py-3 rounded-lg text-sm font-medium border-2 transition-colors ${
+                      createForm.type === "gifting"
+                        ? "border-primary bg-primary/5 text-primary"
+                        : "border-border"
+                    }`}
+                  >
+                    <Gift className="h-4 w-4" />
+                    <div className="text-left">
+                      <p className="font-semibold">Gifting</p>
+                      <p className="text-xs text-muted-foreground">
+                        Pool money for a gift
                       </p>
                     </div>
                   </button>
